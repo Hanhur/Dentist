@@ -1,7 +1,8 @@
 import { translations } from "./translations.js";
 
 // Получить перевод по ключу с текущим языком
-function t(key) {
+function t(key) 
+{
     const lang = localStorage.getItem('lang') || 'cs';
     return translations[lang]?.[key] ?? key;
 }
@@ -22,21 +23,24 @@ const successMessage = document.getElementById('successMessage');
 const strengthBar = document.getElementById('strengthBar');
 
 // Валидация полей
-function validateUsername() {
+function validateUsername() 
+{
     const ok = username.value.trim().length >= 3;
     usernameError.textContent = t('signup.usernameError');
     usernameError.classList.toggle('visible', !ok);
     return ok;
 }
 
-function validateEmail() {
+function validateEmail() 
+{
     const ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
     emailError.textContent = t('signup.emailError');
     emailError.classList.toggle('visible', !ok);
     return ok;
 }
 
-function validatePassword() {
+function validatePassword() 
+{
     const val = password.value;
     const ok = val.length >= 6;
 
@@ -48,22 +52,23 @@ function validatePassword() {
     if (/\d/.test(val)) strength++;
     if (/[^A-Za-z0-9]/.test(val)) strength++;
     strengthBar.style.width = (strength / 5) * 100 + '%';
-    strengthBar.style.background =
-        strength <= 2 ? '#e74c3c' : strength <= 4 ? '#f39c12' : '#2ecc71';
+    strengthBar.style.background = strength <= 2 ? '#e74c3c' : strength <= 4 ? '#f39c12' : '#2ecc71';
 
     passwordError.textContent = t('signup.passwordError');
     passwordError.classList.toggle('visible', !ok);
     return ok;
 }
 
-function validateConfirm() {
+function validateConfirm() 
+{
     const ok = confirmPassword.value === password.value && confirmPassword.value !== '';
     confirmError.textContent = t('signup.confirmError');
     confirmError.classList.toggle('visible', !ok);
     return ok;
 }
 
-function validateTerms() {
+function validateTerms() 
+{
     const ok = terms.checked;
     termsError.textContent = t('signup.termsError');
     termsError.classList.toggle('visible', !ok);
@@ -89,7 +94,8 @@ form.addEventListener('submit', (e) => {
         validateConfirm() &
         validateTerms();
 
-    if (ok) {
+    if (ok) 
+    {
         successMessage.textContent = t('signup.success');
         successMessage.classList.add('visible');
         form.reset();
