@@ -2,7 +2,7 @@
 {
     display: flex;
     justify-content: space-between;
-    gap: 10px;
+    gap: 20px;
     padding: 100px;
 }
 .contact-book_title
@@ -88,7 +88,7 @@
 /* =========================== Social Media ====================== */
 .wrapper-social
 {
-    padding: 100px 110px;
+    padding: 100px 50px;
 }
 .social-box
 {
@@ -102,7 +102,7 @@
     font-weight: 700;
     font-size: 38px;
     line-height: 1.2;
-    width: 670px;
+    width: 455px;
     color: var(--colors-Neutral-800);
 }
 .social-btn
@@ -112,6 +112,7 @@
     height: 68px;
     border-radius: 12px;
     padding: 24px 32px;
+    white-space: nowrap;
     color: var(--colors-Neutral-100);
     background-color: var(--colors-Primary-Accent);
 }
@@ -120,7 +121,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0 26px;
+    flex-wrap: wrap;
+    gap: 26px;
 }
 .social-block_item
 {
@@ -181,7 +183,6 @@
 }
 .social-block_link
 {
-    width: 123px;
     font-weight: 700;
     text-decoration: underline;
     color: var(--colors-Primary-Accent);
@@ -263,6 +264,41 @@
         width: 200px;
     }
 }
+@media screen and (max-width: 820px) 
+{
+    .social-box 
+    {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .social-title
+    {
+        font-size: 35px;
+        width: 420px;
+        text-align: center;
+    }
+}
+@media screen and (max-width: 730px) 
+{
+    .social-block_list
+    {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+    }
+}
+@media screen and (max-width: 629px) 
+{
+    .social-title 
+    {
+        font-size: 30px;
+        width: 360px;
+    }
+    .social-block_list
+    {
+        display: flex;
+    }
+}
 @media screen and (max-width: 435px) 
 {
     .contact-book_title 
@@ -291,5 +327,10 @@
     {
         font-size: 16px;
         width: 175px;
+    }
+    .social-title 
+    {
+        font-size: 22px;
+        width: 275px;
     }
 }
