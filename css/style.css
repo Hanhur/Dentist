@@ -1568,6 +1568,22 @@ body
     {
         width: 285px;
     }
+    .services-treatment_img 
+    {
+        padding: 50px 100px;
+    }
+    .services-prosthetic_img 
+    {
+        padding: 50px 110px;
+    }
+    .services-surgery_img 
+    {
+        padding: 45px 100px;
+    }
+    .services-prevention_img 
+    {
+        padding: 65px 100px;
+    }
     .services_title 
     {
         font-size: 16px;

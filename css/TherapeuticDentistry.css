@@ -1,6 +1,6 @@
 .wrapper-single
 {
-    padding: 150px 100px;
+    padding: 100px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -281,6 +281,7 @@
     {
         font-size: 15px;
         width: 342px;
+        margin-bottom: 100px;
     }
 }
 @media screen and (max-width: 535px) 
