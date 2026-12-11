@@ -1,4 +1,12 @@
 /* ========================== About Dentist ===================== */
+.wrapper-content
+{
+    background-image: url(../images/bg_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+}
 .wrapper-dentist
 {
     padding: 100px 0;

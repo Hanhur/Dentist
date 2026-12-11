@@ -39,7 +39,6 @@ body
     font-weight: 400; 
     font-size: 18px;
     line-height: 1.6;
-    /* color: var(--colors-Neutral-100); */
 }
 
 @font-face {
@@ -73,6 +72,14 @@ body
 }
 
 /* =============================== Header ============================= */
+.wrapper-header
+{
+    background-image: url(../images/bg_1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+}
 .header-inner
 {
     display: flex;
@@ -163,9 +170,10 @@ body
     font-size: 14px;
     line-height: 1.2;
     border-radius: 12px;
-    padding: 20px 24px;
-    color: var(--colors-Neutral-100);
-    background-color: var(--colors-Primary-Accent)
+    padding: 18px 20px;
+    color: var(--colors-Neutral-800);
+    border: 1px solid var(--colors-Neutral-400);
+    /* background-color: var(--colors-Primary-Accent); */
 }
 .header-item:is(:hover, :focus, :active)
 {
@@ -173,10 +181,11 @@ body
     font-size: 16px;
     line-height: 1.1;
     color: var(--colors-Primary-Accent);
-    background-color: var(--colors-Secondary-100);
+    border: 1px solid var(--colors-Neutral-400);
+    /* background-color: var(--colors-Secondary-100); */
     border-radius: 8px;
     padding: 10px 13px;
-    transition-timing-function: var(--cubic)
+    transition-timing-function: var(--cubic);
 }
 /* ========================== Section Clinic ================================ */
 .section-clinic
@@ -187,14 +196,22 @@ body
 .clinic-block
 {
     display: flex;
+    justify-content: center;
     gap: 35px;
     margin-bottom: 50px;
 }
 .clinic-box
 {
     display: flex;
+    align-items: center;
     flex-direction: column;
     justify-content: center;
+    /* background-image: url(../images/LogoIcon.gif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%; */
+    border-radius: 32px;
 }
 .clinic-title
 {
@@ -204,6 +221,7 @@ body
     color: var(--colors-Neutral-800);
     width: 580px;
     margin-bottom: 40px;
+    text-align: center;
 }
 .clinic-title span
 {
@@ -239,7 +257,8 @@ body
     padding: 30px;
     border-radius: 28px;
     border: 1px solid var(--colors-Neutral-100);
-    background-color: var(--colors-Neutral-100);
+    /* background-color: var(--colors-Neutral-100); */
+    background-color: transparent;
     box-shadow: var(--box-shadow);
 }
 .box-contant_img
@@ -289,7 +308,7 @@ body
 .box-contact_link
 {
     font-size: 16px;
-    color: var(--colors-Neutral-600);
+    color: var(--colors-Neutral-800);
 }
 .box-contact__link
 {
@@ -319,7 +338,7 @@ body
 .box-contact-services_link
 {
     font-size: 16px;
-    color: var(--colors-Neutral-600);
+    color: var(--colors-Neutral-800);
     margin-bottom: 6px;
 }
 .box-contact-services_link:hover,
@@ -538,7 +557,7 @@ body
 }
 .moore_text
 {
-    color: var(--colors-Neutral-600);
+    color: var(--colors-Neutral-700);
     width: 325px;
 }
 .mission_btn
@@ -644,7 +663,8 @@ body
     border-radius: 12px;
     margin-bottom: 32px;
     padding: 18px;
-    border: 1px solid var(--colors-Neutral-400);
+    border: 1px solid var(--colors-Neutral-600);
+    background-color: transparent;
 }
 .form-select-wrapper
 {
@@ -676,7 +696,8 @@ body
     padding: 20px 18px;
     margin-bottom: 30px;
     resize: none;
-    border: 1px solid var(--colors-Neutral-400);
+    border: 1px solid var(--colors-Neutral-600);
+    background-color: transparent;
 }
 .form-input::placeholder,
 .form-textarea::placeholder,
@@ -687,7 +708,7 @@ body
     font-size: 18px;
     line-height: 1.6;
     color: var(--colors-Neutral-600);
-    background-color: var(--colors-Neutral-100);
+    background-color: transparent;
 }
 .form-input:focus,
 .form-textarea:focus
@@ -862,19 +883,17 @@ body
 /* =========================================================================================== */
 .lang-select 
 {
-    border: none;
     outline: none;
-    padding: 10px;
+    padding: 14px;
     border: 1px solid var(--colors-Neutral-400);
     border-radius: 12px;
-    color: var(--colors-Neutral-800);
+    background-color: transparent;
     cursor: pointer;
 }
 /* ================================= Swipper ======================================= */
 .swipper-doctors
 {
     display: flex;
-    margin-bottom: 26px;
     border-radius: 32px;
     width: 100%;
     height: 600px;

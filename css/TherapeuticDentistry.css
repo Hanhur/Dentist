@@ -1,3 +1,11 @@
+.wrapper-content
+{
+    background-image: url(../images/bg_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+}
 .wrapper-single
 {
     padding: 100px;
@@ -45,9 +53,7 @@
     border-radius: 32px;
     padding: 54px 34px;
     width: 680px;
-    background-color: #FEFEFE;
-    border: 1px solid var(--colors-Neutral-400);
-    box-shadow: var(--box-shadow);
+    background-color: transparent;
 }
 .plans-standard_span
 {
@@ -95,7 +101,7 @@
     width: 45px;
     padding: 10px;
     border-radius: 20px;
-    background-color: #EFDEFF;
+    background-color: var(--colors-Secondary-600);
 }
 .plans_span
 {

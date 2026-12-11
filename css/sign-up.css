@@ -18,13 +18,22 @@ body {
 }
 
 .register-container {
-    background: var(--colors-Neutral-100);
+    background-color: transparent;
     padding: 40px 30px;
     border-radius: 12px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
     width: 100%;
     max-width: 420px;
     animation: fadeIn 0.5s ease-in-out;
+}
+
+.wrapper-content
+{
+    background-image: url(../images/bg_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
 }
 
 @keyframes fadeIn {
@@ -64,11 +73,12 @@ input[type="email"],
 input[type="password"] {
     width: 100%;
     padding: 12px 14px;
-    border: 1.5px solid #ddd;
+    border: 1.5px solid #918989;
     border-radius: 8px;
     font-size: 15px;
     transition: border-color 0.3s, box-shadow 0.3s;
     outline: none;
+    background-color: transparent;
 }
 
 input:focus {

@@ -1,3 +1,11 @@
+.wrapper-content
+{
+    background-image: url(../images/bg_2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+}
 .sercives_block
 {
     padding: 100px 109px;
