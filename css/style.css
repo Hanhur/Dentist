@@ -1,5 +1,4 @@
-html 
-{
+html {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -7,19 +6,16 @@ html
 
 *,
 *::after,
-*::before 
-{
+*::before {
     box-sizing: inherit;
 }
 
-a
-{
+a {
     color: inherit;
     text-decoration: none;
 }
 
-button 
-{
+button {
     padding: 0;
     border: none;
     background-color: transparent;
@@ -28,15 +24,13 @@ button
 }
 
 ul,
-ol
-{
+ol {
     list-style-type: none;
 }
 
-body 
-{
+body {
     font-family: "Plus Jakarta Sans", sans-serif;
-    font-weight: 400; 
+    font-weight: 400;
     font-size: 18px;
     line-height: 1.6;
 }
@@ -48,8 +42,7 @@ body
     src: url("../fonts/PlusJakartaSans-Bold.ttf") format("ttf");
 }
 
-:root 
-{
+:root {
     --colors-Primary-Accent: #5D4FFF;
     --colors-Secondary-100: #F2F1FE;
     --colors-Secondary-600: #C2B8FF;
@@ -64,86 +57,78 @@ body
     --cubic: 250ms cubic-bezier(0.4, 0, 0.2, 1);
     --box-shadow: 0 0 0.7em rgba(0, 0, 0, 0.3);
 }
-.container
-{
+
+.container {
     max-width: 1440px;
     padding: 0 15px;
     margin: 0 auto;
 }
 
 /* =============================== Header ============================= */
-.wrapper-header
-{
-    background-image: url(../images/bg_1.jpg);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    width: 100%;
-}
-.header-inner
-{
+
+.header-inner {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
     padding: 25px 0;
     flex-wrap: wrap;
 }
-.nav
-{
+
+.nav {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 35px;
 }
-.nav-link
-{
+
+.nav-link {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
 }
-.nav-logo
-{
+
+.nav-logo {
     width: 42px;
 }
-.nav-text
-{
+
+.nav-text {
     font-weight: 700;
-    font-size: 32px;
+    font-size: 38px;
     line-height: 1;
     color: var(--colors-Neutral-800);
 }
-.address-box
-{
+
+.address-box {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 33px;
 }
-.header-list
-{
+
+.header-list {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 33px;
 }
-.header-item
-{
+
+.header-item {
     font-size: 16px;
     color: var(--colors-Neutral-800);
     border-radius: 8px;
     padding: 10px 13px;
     transition-timing-function: var(--cubic)
 }
-.header_link
-{
+
+.header_link {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
 }
-.header-address_list
-{
+
+.header-address_list {
     font-size: 14px;
     line-height: 1.2;
     color: var(--colors-Neutral-800);
@@ -153,19 +138,19 @@ body
     width: 185px;
     height: 55px;
 }
-.header-address_link
-{
+
+.header-address_link {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 6px;
 }
-.header-address_link img 
-{
+
+.header-address_link img {
     width: 19px;
 }
-.header-btn
-{
+
+.header-btn {
     font-weight: 700;
     font-size: 14px;
     line-height: 1.2;
@@ -173,48 +158,54 @@ body
     padding: 18px 20px;
     color: var(--colors-Neutral-800);
     border: 1px solid var(--colors-Neutral-400);
-    /* background-color: var(--colors-Primary-Accent); */
 }
-.header-item:is(:hover, :focus, :active)
-{
+
+.header-item:is(:hover, :focus, :active) {
     font-weight: 700;
     font-size: 16px;
     line-height: 1.1;
     color: var(--colors-Primary-Accent);
     border: 1px solid var(--colors-Neutral-400);
-    /* background-color: var(--colors-Secondary-100); */
     border-radius: 8px;
     padding: 10px 13px;
     transition-timing-function: var(--cubic);
 }
-/* ========================== Section Clinic ================================ */
-.section-clinic
+
+.header-map
 {
+    width: 200px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+/* ========================== Section Clinic ================================ */
+
+.section-clinic {
     margin-top: 100px;
     margin-bottom: 200px;
 }
-.clinic-block
-{
+
+.clinic-block {
     display: flex;
     justify-content: center;
     gap: 35px;
     margin-bottom: 50px;
 }
-.clinic-box
-{
+
+.clinic-box {
     display: flex;
     align-items: center;
     flex-direction: column;
     justify-content: center;
-    /* background-image: url(../images/LogoIcon.gif);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    width: 100%; */
     border-radius: 32px;
 }
-.clinic-title
+
+.clinic-zub
 {
+    width: 350px;
+}
+
+.clinic-title {
     font-weight: 700;
     font-size: 58px;
     line-height: 1.0;
@@ -223,18 +214,18 @@ body
     margin-bottom: 40px;
     text-align: center;
 }
-.clinic-title span
-{
+
+.clinic-title span {
     color: var(--colors-Primary-Accent);
 }
-.clinic-text
-{
+
+.clinic-text {
     width: 100%;
     margin-bottom: 44px;
     color: var(--colors-Neutral-600);
 }
-.clinic-btn 
-{
+
+.clinic-btn {
     font-weight: 700;
     line-height: 1.1;
     padding: 24px;
@@ -245,9 +236,11 @@ body
     color: var(--colors-Neutral-100);
     background-color: var(--colors-Primary-Accent);
 }
+
+
 /* ===================================== Block Services ================================= */
-.block-services
-{
+
+.block-services {
     display: flex;
     align-items: center;
     justify-content: space-around;
@@ -257,43 +250,42 @@ body
     padding: 30px;
     border-radius: 28px;
     border: 1px solid var(--colors-Neutral-100);
-    /* background-color: var(--colors-Neutral-100); */
     background-color: transparent;
     box-shadow: var(--box-shadow);
 }
-.box-contant_img
-{
+
+.box-contant_img {
     width: 62px;
     padding: 18px 14px;
     border-radius: 20px;
     background-color: var(--colors-Primary-Accent);
 }
-.box-open-hours_img
-{
+
+.box-open-hours_img {
     width: 62px;
     padding: 12px;
     border-radius: 20px;
     background-color: var(--colors-Primary-Accent);
 }
-.box-contant-services_img
-{
+
+.box-contant-services_img {
     width: 62px;
     padding: 13px 17px;
     border-radius: 20px;
     background-color: var(--colors-Primary-Accent);
 }
+
 .box-contact,
 .box-contact-open-hours,
-.box-contact-services
-{
+.box-contact-services {
     display: flex;
     align-items: center;
     gap: 0 16px;
 }
+
 .box-contact_text,
 .box-open-hours_text,
-.box-contact-services_text
-{
+.box-contact-services_text {
     font-weight: 700;
     font-size: 20px;
     line-height: 1.2;
@@ -301,17 +293,17 @@ body
     width: 180px;
     margin-bottom: 9px;
 }
-.box-open-hours_item
-{
+
+.box-open-hours_item {
     width: 233px;
 }
-.box-contact_link
-{
+
+.box-contact_link {
     font-size: 16px;
     color: var(--colors-Neutral-800);
 }
-.box-contact__link
-{
+
+.box-contact__link {
     font-weight: 700;
     font-size: 16px;
     line-height: 1.1;
@@ -319,42 +311,44 @@ body
     color: var(--colors-Primary-Accent);
     border-bottom: 2px solid var(--colors-Primary-Accent);
 }
-.box-open-hours_link span
-{
+
+.box-open-hours_link span {
     font-weight: 700;
     font-size: 16px;
     line-height: 1.1;
     color: var(--colors-Primary-Accent);
 }
-.box-open-hours_link
-{
+
+.box-open-hours_link {
     font-size: 16px;
     color: var(--colors-Neutral-600);
 }
-.box-contact-services_item
-{
+
+.box-contact-services_item {
     width: 220px;
 }
-.box-contact-services_link
-{
+
+.box-contact-services_link {
     font-size: 16px;
     color: var(--colors-Neutral-800);
     margin-bottom: 6px;
 }
+
 .box-contact-services_link:hover,
 .box-contact_link:hover,
 .contact-link:hover,
 .contactUs_link:hover,
 .menu-item:hover,
 .menu_item:hover,
-.contact-span p:hover
-{
+.contact-span p:hover {
     font-weight: 700;
     color: var(--colors-Primary-Accent);
 }
+
+
 /* ================================ Our Services ========================== */
-.our-team_block-link
-{
+
+.our-team_block-link {
     font-weight: 700;
     font-size: 16px;
     line-height: 1.1;
@@ -363,8 +357,8 @@ body
     border: 1px solid var(--colors-Neutral-300);
     color: var(--colors-Primary-Accent);
 }
-.our-team_dental
-{
+
+.our-team_dental {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -372,16 +366,16 @@ body
     gap: 0 10px;
     margin-top: 20px;
 }
-.our-team_dental-title
-{
+
+.our-team_dental-title {
     font-weight: 700;
     font-size: 38px;
     line-height: 1.2;
     width: 730px;
     color: var(--colors-Neutral-800);
 }
-.our-team_dental-btn
-{
+
+.our-team_dental-btn {
     font-weight: 700;
     line-height: 1.1;
     border-radius: 12px;
@@ -393,16 +387,16 @@ body
     color: var(--colors-Neutral-100);
     background-color: var(--colors-Primary-Accent);
 }
-.services__block
-{
+
+.services__block {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
     gap: 50px;
     flex-wrap: wrap;
 }
-.services_block
-{
+
+.services_block {
     display: flex;
     flex-direction: column;
     border-radius: 32px;
@@ -410,84 +404,86 @@ body
     border: 1px solid var(--colors-Neutral-400);
     box-shadow: var(--box-shadow);
 }
-.services-treatment_img
-{
+
+.services-treatment_img {
     padding: 35px 147px 55px 150px;
     border-radius: 32px 32px 0 0;
     background-color: var(--colors-Secondary-600);
 }
-.services-prosthetic_img
-{
+
+.services-prosthetic_img {
     padding: 35px 159px 35px 158px;
     border-radius: 32px 32px 0 0;
     background-color: var(--colors-Secondary-600);
 }
-.services-surgery_img
-{
+
+.services-surgery_img {
     padding: 33px 133px 33px 131px;
     border-radius: 32px 32px 0 0;
     background-color: var(--colors-Secondary-600);
 }
-.services-prevention_img
-{
+
+.services-prevention_img {
     padding: 65px 127px 66px 144px;
     border-radius: 32px 32px 0 0;
     background-color: var(--colors-Secondary-600);
 }
+
 .services-treatment,
 .services-prosthetic,
 .services-surgery,
-.services-prevention
-{
+.services-prevention {
     display: flex;
     flex-direction: column;
     padding: 30px;
 }
-.services_title
-{
+
+.services_title {
     font-weight: 700;
     font-size: 24px;
     line-height: 1.2;
     color: var(--colors-Neutral-800);
     margin-bottom: 15px;
 }
-.services_text
-{
+
+.services_text {
     color: var(--colors-Neutral-600);
     margin-bottom: 30px;
 }
-.services_link
-{
+
+.services_link {
     font-weight: 700;
     font-size: 16px;
     line-height: 1.1;
     color: var(--colors-Primary-Accent);
     text-decoration: underline;
 }
+
+
 /* ================================== About Us ============================== */
-.inner-block
-{
+
+.inner-block {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 200px 109px;
     margin-bottom: 300px;
 }
-.block-img
-{
+
+.block-img {
     display: flex;
     position: relative;
     margin-right: 35px;
 }
-.block-img_1
-{
+
+.block-img_1 {
     z-index: 1;
     border-radius: 40px;
     width: 472px;
     box-shadow: var(--box-shadow);
 }
-.block-img_2
-{
+
+.block-img_2 {
     content: '';
     position: absolute;
     z-index: 2;
@@ -497,15 +493,15 @@ body
     width: 472px;
     box-shadow: var(--box-shadow);
 }
-.block-mission
-{
+
+.block-mission {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     margin-top: -350px;
 }
-.mission_link
-{
+
+.mission_link {
     font-weight: 700;
     font-size: 16px;
     line-height: 1.1;
@@ -516,8 +512,8 @@ body
     border: 1px solid var(--colors-Neutral-400);
     margin-bottom: 20px;
 }
-.mission_title
-{
+
+.mission_title {
     font-weight: 700;
     font-size: 38px;
     line-height: 1.2;
@@ -525,29 +521,29 @@ body
     width: 520px;
     margin-bottom: 21px;
 }
-.mission_text
-{
+
+.mission_text {
     color: var(--colors-Neutral-600);
     width: 520px;
     margin-bottom: 25px;
 }
-.mission-moore
-{
+
+.mission-moore {
     display: flex;
     align-items: center;
     gap: 15px;
 }
-.moore_img
-{
+
+.moore_img {
     width: 100px;
     height: 100px;
     border-radius: 100%;
     object-fit: cover;
     flex-shrink: 0;
-    overflow: hidden; 
+    overflow: hidden;
 }
-.moore_title
-{
+
+.moore_title {
     font-weight: 700;
     font-size: 38px;
     line-height: 1.2;
@@ -555,13 +551,13 @@ body
     width: 235px;
     margin-bottom: 3px;
 }
-.moore_text
-{
+
+.moore_text {
     color: var(--colors-Neutral-700);
     width: 325px;
 }
-.mission_btn
-{
+
+.mission_btn {
     font-weight: 700;
     line-height: 1.1;
     padding: 24px 32px;
@@ -569,16 +565,18 @@ body
     color: var(--colors-Neutral-100);
     background-color: var(--colors-Primary-Accent);
 }
+
+
 /* ============================ Contact Us ============================ */
-.wrapper-contactUs
-{
+
+.wrapper-contactUs {
     display: flex;
     align-items: center;
     justify-content: space-around;
     margin-bottom: 125px;
 }
-.contactUs-link
-{
+
+.contactUs-link {
     font-weight: 700;
     font-size: 16px;
     line-height: 1.1;
@@ -588,8 +586,8 @@ body
     border: 1px solid var(--colors-Neutral-400);
     box-shadow: var(--box-shadow);
 }
-.contactUs-title
-{
+
+.contactUs-title {
     font-weight: 700;
     font-size: 38px;
     line-height: 1.2;
@@ -598,37 +596,39 @@ body
     margin-bottom: 16px;
     color: var(--colors-Neutral-800);
 }
-.contactUs-text
-{
+
+.contactUs-text {
     width: 494px;
     margin-bottom: 40px;
     color: var(--colors-Neutral-600);
 }
-.contactUs-list
-{
+
+.contactUs-list {
     display: flex;
     align-items: center;
     gap: 0 40px;
 }
-.contactUs_link
-{
+
+.contactUs_link {
     display: flex;
     align-items: center;
     gap: 0 14px;
     white-space: nowrap;
     color: var(--colors-Neutral-800);
 }
-.contactUs-img
-{
+
+.contactUs-img {
     width: 44px;
     height: 44px;
     border-radius: 14px;
     padding: 12px;
     background-color: var(--colors-Primary-Accent);
 }
+
+
 /* ============================= Form ========================= */
-.form-contactUs
-{
+
+.form-contactUs {
     width: 648px;
     height: 682px;
     border-radius: 32px;
@@ -636,28 +636,28 @@ body
     border: 1px solid var(--colors-Neutral-400);
     box-shadow: var(--box-shadow);
 }
+
 .form-box_1,
-.form-box_2
-{
+.form-box_2 {
     display: flex;
     gap: 0 28px;
 }
-.form-item
-{
+
+.form-item {
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
-.form-label
-{
+
+.form-label {
     font-weight: 700;
     line-height: 1.1;
     margin-bottom: 16px;
     width: 180px;
     color: var(--colors-Neutral-700);
 }
-.form-input
-{
+
+.form-input {
     width: 262px;
     height: 60px;
     border-radius: 12px;
@@ -666,30 +666,30 @@ body
     border: 1px solid var(--colors-Neutral-600);
     background-color: transparent;
 }
-.form-select-wrapper
-{
+
+.form-select-wrapper {
     display: flex;
     align-items: center;
     position: relative;
 }
-.form-select
-{
+
+.form-select {
     appearance: none;
 }
-.form-img
-{
+
+.form-img {
     content: '';
     position: absolute;
     top: 20px;
     right: 15px;
 }
-.form_box
-{
+
+.form_box {
     display: flex;
     flex-direction: column;
 }
-.form-textarea
-{
+
+.form-textarea {
     width: 552px;
     height: 146px;
     border-radius: 12px;
@@ -699,31 +699,31 @@ body
     border: 1px solid var(--colors-Neutral-600);
     background-color: transparent;
 }
+
 .form-input::placeholder,
 .form-textarea::placeholder,
-.form-select
-{
+.form-select {
     font-family: "Plus Jakarta Sans", sans-serif;
-    font-weight: 400; 
+    font-weight: 400;
     font-size: 18px;
     line-height: 1.6;
     color: var(--colors-Neutral-600);
     background-color: transparent;
 }
+
 .form-input:focus,
-.form-textarea:focus
-{
+.form-textarea:focus {
     outline: none;
     color: var(--colors-Primary-Accent);
     border: 2px solid var(--colors-Primary-Accent);
 }
+
 .form-input:focus::placeholder,
-.form-textarea:focus::placeholder
-{
+.form-textarea:focus::placeholder {
     color: var(--colors-Primary-Accent);
 }
-.form-btn
-{
+
+.form-btn {
     font-weight: 700;
     line-height: 1.1;
     padding: 24px 32px;
@@ -731,24 +731,26 @@ body
     color: var(--colors-Neutral-100);
     background-color: var(--colors-Primary-Accent);
 }
-.form-status
-{
+
+.form-status {
     color: var(--colors-Neutral-600);
 }
+
+
 /* ========================================= Footer ============================ */
-.wrapper-footer
-{
+
+.wrapper-footer {
     display: flex;
     align-items: center;
     justify-content: space-around;
     flex-wrap: wrap;
     padding: 90px 60px;
-    gap: 10px; 
+    gap: 10px;
     width: 100%;
     position: relative;
 }
-.wrapper-footer::before
-{
+
+.wrapper-footer::before {
     content: '';
     position: absolute;
     width: 100%;
@@ -756,8 +758,8 @@ body
     margin-bottom: 35px;
     border: 1px solid var(--colors-Neutral-400);
 }
-.subscribe
-{
+
+.subscribe {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     align-items: center;
@@ -768,111 +770,111 @@ body
     gap: 25px;
     color: var(--colors-Neutral-800);
 }
-.subscribe img
-{
+
+.subscribe img {
     width: 150px;
 }
-.pages
-{
+
+.pages {
     width: 150px;
     margin-right: 50px;
 }
-.footer-menu
-{
+
+.footer-menu {
     display: flex;
     gap: 50px;
 }
-.menu-box
-{
+
+.menu-box {
     display: flex;
     gap: 0 25px;
 }
+
 .menu-text,
 .pages-text,
-.contact-text
-{
+.contact-text {
     font-weight: 700;
     font-size: 16px;
     line-height: 1.1;
     margin-bottom: 21px;
     color: var(--colors-Neutral-800);
 }
+
 .menu-list,
-.menu_list
-{
+.menu_list {
     display: flex;
     flex-direction: column;
     gap: 23px 0;
 }
+
 .menu-item,
-.menu_item
-{
+.menu_item {
     width: 100px;
 }
+
 .menu-link,
 .menu_link,
 .pages-link,
-.contact-link
-{
+.contact-link {
     font-size: 16px;
     line-height: 1.1;
     color: var(--colors-Neutral-600);
 }
-.pages-list
-{
+
+.pages-list {
     display: flex;
     flex-direction: column;
     gap: 23px 0;
 }
-.contact-list
-{
+
+.contact-list {
     display: flex;
     flex-direction: column;
     gap: 23px 0;
 }
+
 .contact-item,
-.contact-link
-{
+.contact-link {
     display: flex;
     align-items: center;
     gap: 0 10px;
 }
-.contact-item p
-{
+
+.contact-item p {
     width: 218px;
     font-size: 16px;
     line-height: 1.1;
     color: var(--colors-Neutral-600);
 }
-.footer-box
-{
+
+.footer-box {
     display: flex;
     align-items: center;
     justify-content: space-around;
     margin-bottom: 35px;
 }
-.footer__box
-{
+
+.footer__box {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 18px;
 }
-.footer-box_list
-{
+
+.footer-box_list {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 18px;
 }
-.footer-box__link
-{
+
+.footer-box__link {
     display: flex;
     align-items: center;
     gap: 8px;
 }
-.footer-box_text
-{
+
+.footer-box_text {
     font-weight: 700;
     font-size: 28px;
     line-height: 1;
@@ -880,9 +882,10 @@ body
     margin-right: 26px;
 }
 
+
 /* =========================================================================================== */
-.lang-select 
-{
+
+.lang-select {
     outline: none;
     padding: 14px;
     border: 1px solid var(--colors-Neutral-400);
@@ -890,135 +893,117 @@ body
     background-color: transparent;
     cursor: pointer;
 }
+
+
 /* ================================= Swipper ======================================= */
-.swipper-doctors
-{
+
+.swipper-doctors {
     display: flex;
     border-radius: 32px;
     width: 100%;
     height: 600px;
     object-fit: cover;
 }
+
 .swiper-button-next,
-.swiper-button-prev
-{
+.swiper-button-prev {
     color: var(--colors-Primary-Accent);
 }
+
+
 /* ======================================= Media ======================================= */
 
-@media screen and (max-width: 1200px)
-{
-    .footer-menu
-    {
+@media screen and (max-width: 1200px) {
+    .footer-menu {
         gap: 0;
     }
-    .subscribe
-    {
+    .subscribe {
         gap: 20px;
     }
 }
-@media screen and (max-width: 1180px)
-{
-    .contactUs-title
-    {
+
+@media screen and (max-width: 1180px) {
+    .contactUs-title {
         font-size: 33px;
         width: 380px;
     }
-    .contactUs-list
-    {
+    .contactUs-list {
         gap: 20px;
     }
-    .form-contactUs
-    {
+    .form-contactUs {
         width: 625px;
         height: 640px;
         padding: 50px 35px;
     }
 }
-@media screen and (max-width: 1135px)
-{
-    .header-inner
-    {
+
+@media screen and (max-width: 1135px) {
+    .header-inner {
         display: flex;
         gap: 20px;
     }
-    .clinic-title
-    {
+    .clinic-title {
         width: 472px;
         font-size: 55px;
     }
-    .our-team_dental-title
-    {
+    .our-team_dental-title {
         font-size: 32px;
         width: 610px;
     }
-    .services__block
-    {
+    .services__block {
         gap: 30px;
     }
-    .block-img_1 
-    {
+    .block-img_1 {
         width: 372px;
     }
-    .block-img_2 
-    {
+    .block-img_2 {
         top: 350px;
         left: 235px;
         width: 362px;
     }
-    .contactUs-title
-    {
+    .contactUs-title {
         font-size: 28px;
         width: 325px;
     }
-    .contactUs-list
-    {
+    .contactUs-list {
         flex-direction: column;
         align-items: stretch;
         gap: 15px 0;
         width: 250px;
     }
-    .wrapper-footer
-    {
+    .wrapper-footer {
         gap: 25px;
     }
-    .footer-menu 
-    {
+    .footer-menu {
         display: flex;
         gap: 50px;
         margin-left: 50px;
     }
 }
-@media screen and (max-width: 1000px)
-{
-    .clinic-title
-    {
+
+@media screen and (max-width: 1000px) {
+    .clinic-title {
         width: 580px;
         font-size: 45px;
         text-align: center;
     }
-    .clinic-btn
-    {
+    .clinic-btn {
         margin: 0 auto;
     }
-    .clinic-block
-    {
+    .clinic-block {
         flex-direction: column;
         align-items: center;
         justify-content: center;
     }
-    .swiper-wrapper
-    {
-        width: 100%; 
+    .swiper-wrapper {
+        width: 100%;
         max-width: 600px;
-        margin: 0 auto; 
+        margin: 0 auto;
     }
-    .swipper-doctors
-    {
+    .swipper-doctors {
         width: 100%;
     }
-    .block-services
-    {
+    .block-services {
         width: 500px;
         align-content: center;
         align-items: stretch;
@@ -1026,596 +1011,482 @@ body
         gap: 30px;
         margin: 0 auto;
     }
-    .our-team_dental
-    {
+    .our-team_dental {
         flex-direction: column;
     }
-    .our-team_dental-title
-    {
+    .our-team_dental-title {
         text-align: center;
         font-size: 30px;
         width: 567px;
         margin-bottom: 30px;
     }
-    .services_block 
-    {
+    .services_block {
         width: 410px;
     }
-    .services-treatment_img 
-    {
+    .services-treatment_img {
         padding: 50px 147px 55px 150px;
     }
-    .services-prosthetic_img
-    {
+    .services-prosthetic_img {
         padding: 50px 159px 50px 158px;
     }
-    .services-surgery_img 
-    {
+    .services-surgery_img {
         padding: 45px 133px 33px 131px;
     }
-    .services_title
-    {
+    .services_title {
         font-size: 21px;
     }
-    .block-img_1 
-    {
+    .block-img_1 {
         width: 315px;
     }
-    .block-img_2 
-    {
+    .block-img_2 {
         top: 310px;
         left: 200px;
     }
-    .block-mission
-    {
+    .block-mission {
         margin-top: -280px;
     }
-    .wrapper-contactUs
-    {
+    .wrapper-contactUs {
         display: flex;
         flex-direction: column;
     }
-    .contactUs-block
-    {
+    .contactUs-block {
         display: flex;
         align-items: center;
         flex-direction: column;
         margin-bottom: 30px;
     }
-    .contactUs-list
-    {
+    .contactUs-list {
         justify-content: center;
         flex-direction: row;
         gap: 0 20px;
     }
-    .contactUs-title 
-    {
+    .contactUs-title {
         font-size: 28px;
         width: 480px;
         text-align: center;
     }
 }
-@media screen and (max-width: 930px)
-{
-    .moore_title
-    {
+
+@media screen and (max-width: 930px) {
+    .moore_title {
         font-size: 32px;
     }
-    .moore_text
-    {
+    .moore_text {
         width: 225px;
     }
 }
-@media screen and (max-width: 885px)
-{
-    .clinic-title
-    {
+
+@media screen and (max-width: 885px) {
+    .clinic-title {
         width: 448px;
         font-size: 38px;
     }
-    .clinic-btn
-    {
+    .clinic-btn {
         width: 215px;
         height: 58px;
         font-size: 16px;
         padding: 15px;
     }
-    .services_block 
-    {
+    .services_block {
         width: 410px;
     }
-    .block-img_1 
-    {
+    .block-img_1 {
         width: 287px;
     }
-    .block-img_2 
-    {
+    .block-img_2 {
         top: 290px;
         left: 183px;
         width: 325px;
     }
-    .block-mission
-    {
+    .block-mission {
         margin-top: -238px;
     }
-    .moore_title
-    {
+    .moore_title {
         width: 185px;
         font-size: 30px;
     }
-    .moore_text
-    {
+    .moore_text {
         width: 200px;
     }
 }
-@media screen and (max-width: 785px)
-{
-    .clinic-title
-    {
+
+@media screen and (max-width: 785px) {
+    .clinic-title {
         font-size: 35px;
     }
-    .inner-block
-    {
+    .inner-block {
         margin-top: 200px;
         flex-direction: column-reverse;
         margin-bottom: 0;
     }
-    .block-mission
-    {
+    .block-mission {
         margin-bottom: 25px;
     }
-    .block-img
-    {
+    .block-img {
         flex-direction: column;
         justify-content: center;
         gap: 25px;
         margin-right: 0;
     }
     .block-img_1,
-    .block-img_2
-    {
+    .block-img_2 {
         width: 472px;
     }
-    .block-img_2
-    {
+    .block-img_2 {
         position: static;
         top: auto;
         right: auto;
         bottom: auto;
         left: auto;
     }
-    .moore_img 
-    {
+    .moore_img {
         width: 100px;
         height: 100px;
     }
-    .moore_text 
-    {
+    .moore_text {
         width: 200px;
     }
-    .footer-menu
-    {
+    .footer-menu {
         gap: 0px;
     }
 }
-@media screen and (max-width: 685px)
-{
+
+@media screen and (max-width: 685px) {
     .header-list,
-    .address-box
-    {
+    .address-box {
         gap: 15px;
     }
-    .header-item
-    {
+    .header-item {
         padding: 8px;
     }
-    .swiper-wrapper
-    {
-        width: 100%; 
+    .swiper-wrapper {
+        width: 100%;
         max-width: 500px;
-        margin: 0 auto; 
+        margin: 0 auto;
     }
-    .swipper-doctors
-    {
+    .swipper-doctors {
         width: 100%;
     }
-    .our-team_dental-title
-    {
+    .our-team_dental-title {
         font-size: 25px;
         width: 500px;
     }
-    .footer-menu 
-    {
+    .footer-menu {
         margin-left: 25px;
     }
 }
-@media screen and (max-width: 655px)
-{
+
+@media screen and (max-width: 655px) {
     .form-box_1,
-    .form-box_2
-    {
+    .form-box_2 {
         align-items: center;
         justify-content: center;
         flex-direction: column;
     }
-    .form-contactUs 
-    {
+    .form-contactUs {
         width: 420px;
         height: 885px;
         padding: 50px 35px;
     }
-    .form_box
-    {
+    .form_box {
         align-items: center;
         justify-content: center;
     }
     .form-textarea,
-    .form-label
-    {
+    .form-label {
         width: 262px;
     }
-    .form-btn
-    {
+    .form-btn {
         display: block;
         margin: 0 auto;
     }
-    .subscribe 
-    {
+    .subscribe {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
-    .footer-menu 
-    {
+    .footer-menu {
         display: flex;
         flex-direction: column;
         gap: 25px 0;
         margin-left: 0px;
     }
 }
-@media screen and (max-width: 595px)
-{
-    .header-inner
-    {
+
+@media screen and (max-width: 595px) {
+    .header-inner {
         display: flex;
         flex-direction: column;
     }
-    .header-list
-    {
+    .header-list {
         gap: 15px;
     }
-    .header-item
-    {
+    .header-item {
         padding: 5px 8px;
     }
     .nav,
-    .address-box
-    {
+    .address-box {
         display: flex;
         flex-direction: column;
         gap: 15px;
     }
-    .clinic-title
-    {
+    .clinic-title {
         width: 380px;
         font-size: 28px;
     }
-    .swiper-wrapper
-    {
-        width: 100%; 
+    .swiper-wrapper {
+        width: 100%;
         max-width: 400px;
-        margin: 0 auto; 
+        margin: 0 auto;
     }
-    .swipper-doctors
-    {
+    .swipper-doctors {
         width: 100%;
         height: 400px;
     }
-    .block-services
-    {
+    .block-services {
         width: 400px;
     }
-    .our-team_dental-title
-    {
+    .our-team_dental-title {
         font-size: 21px;
         width: 400px;
     }
     .block-img_1,
-    .block-img_2
-    {
+    .block-img_2 {
         width: 380px;
     }
 }
-@media screen and (max-width: 485px)
-{
-    .contactUs-title 
-    {
+
+@media screen and (max-width: 485px) {
+    .contactUs-title {
         font-size: 21px;
         width: 325px;
     }
-    .contactUs-list 
-    {
+    .contactUs-list {
         flex-direction: column;
         gap: 20px 0;
     }
-    .form-contactUs 
-    {
+    .form-contactUs {
         width: 340px;
         height: 885px;
         padding: 50px 35px;
     }
-    .subscribe img 
-    {
+    .subscribe img {
         width: 135px;
     }
-    .footer-box_list
-    {
+    .footer-box_list {
         flex-direction: column;
     }
 }
-@media screen and (max-width: 455px)
-{
-    .swiper-wrapper
-    {
-        width: 100%; 
+
+@media screen and (max-width: 455px) {
+    .swiper-wrapper {
+        width: 100%;
         max-width: 350px;
-        margin: 0 auto; 
+        margin: 0 auto;
     }
-    .swipper-doctors
-    {
+    .swipper-doctors {
         width: 100%;
     }
-    .block-services
-    {
+    .block-services {
         width: 350px;
         padding: 20px;
     }
     .box-contant_img,
     .box-open-hours_img,
-    .box-contant-services_img
-    {
+    .box-contant-services_img {
         width: 52px;
     }
     .box-contact_text,
     .box-open-hours_text,
-    .box-contact-services_text
-    {
+    .box-contact-services_text {
         font-size: 18px;
     }
-    .our-team_dental-title 
-    {
+    .our-team_dental-title {
         font-size: 18px;
         width: 340px;
     }
-    .our-team_dental-btn 
-    {
+    .our-team_dental-btn {
         width: 215px;
         height: 58px;
         font-size: 16px;
         padding: 15px;
     }
-    .services_block 
-    {
+    .services_block {
         width: 350px;
     }
-    .services-treatment_img 
-    {
+    .services-treatment_img {
         padding: 50px 130px 55px 130px;
     }
-    .services-prosthetic_img 
-    {
+    .services-prosthetic_img {
         padding: 50px 140px 50px 140px;
     }
-    .services_title 
-    {
+    .services_title {
         font-size: 18px;
     }
     .block-img_1,
-    .block-img_2
-    {
+    .block-img_2 {
         width: 320px;
     }
-    .subscribe img 
-    {
+    .subscribe img {
         width: 100px;
     }
-    .menu-text
-    {
+    .menu-text {
         width: 120px;
     }
-    .menu_item 
-    {
+    .menu_item {
         width: 70px;
     }
-    .contact-item
-    {
+    .contact-item {
         width: 160px;
     }
 }
-@media screen and (max-width: 385px)
-{
-    .clinic-title
-    {
+
+@media screen and (max-width: 385px) {
+    .clinic-title {
         width: 285px;
         font-size: 22px;
     }
-    .swiper-wrapper
-    {
-        width: 100%; 
+    .swiper-wrapper {
+        width: 100%;
         max-width: 300px;
-        margin: 0 auto; 
+        margin: 0 auto;
     }
-    .swipper-doctors
-    {
+    .swipper-doctors {
         width: 100%;
     }
-    .block-services
-    {
+    .block-services {
         align-content: stretch;
         width: 300px;
         padding: 10px;
     }
     .box-contant_img,
     .box-open-hours_img,
-    .box-contant-services_img
-    {
+    .box-contant-services_img {
         width: 50px;
     }
     .box-contact_text,
     .box-open-hours_text,
-    .box-contact-services_text
-    {
+    .box-contact-services_text {
         font-size: 16px;
     }
     .box-contact_link,
     .box-contact__link,
     .box-open-hours_link span,
     .box-open-hours_link,
-    .box-contact-services_link
-    {
+    .box-contact-services_link {
         font-size: 14px;
         color: var(--colors-Neutral-600);
     }
-    .our-team_dental-title 
-    {
+    .our-team_dental-title {
         font-size: 16px;
         width: 305px;
     }
-    .services_block 
-    {
+    .services_block {
         width: 310px;
     }
-    .services-treatment_img 
-    {
+    .services-treatment_img {
         padding: 50px 110px 55px 110px;
     }
-    .services-prosthetic_img 
-    {
+    .services-prosthetic_img {
         padding: 50px 120px 50px 120px;
     }
-    .services-surgery_img 
-    {
+    .services-surgery_img {
         padding: 45px 110px 33px 110px;
     }
-    .services-prevention_img 
-    {
+    .services-prevention_img {
         padding: 65px 110px 66px 110px;
     }
     .block-img_1,
-    .block-img_2
-    {
+    .block-img_2 {
         width: 270px;
     }
-    .moore_title 
-    {
+    .moore_title {
         width: 150px;
         font-size: 21px;
     }
-    .moore_text 
-    {
+    .moore_text {
         font-size: 16px;
         width: 155px;
     }
-    .moore_img 
-    {
+    .moore_img {
         width: 80px;
         height: 80px;
     }
-    .contactUs-title 
-    {
+    .contactUs-title {
         font-size: 18px;
         width: 278px;
     }
-    .form-contactUs 
-    {
+    .form-contactUs {
         width: 315px;
         height: 800px;
         padding: 35px;
     }
-    .form-input
-    {
+    .form-input {
         margin-bottom: 16px;
     }
-    .subscribe img 
-    {
+    .subscribe img {
         width: 85px;
     }
-    .menu-link, 
-    .menu_link, 
-    .pages-link, 
+    .menu-link,
+    .menu_link,
+    .pages-link,
     .contact-link,
-    .contact-item p
-    {
+    .contact-item p {
         font-size: 14px;
     }
 }
-@media screen and (max-width: 355px)
-{
+
+@media screen and (max-width: 355px) {
     .header-item,
     .header-address_list,
-    .header-btn
-    {
+    .header-btn {
         font-size: 13px;
     }
     .header-address_list,
-    .header-btn
-    {
+    .header-btn {
         padding: 18px;
     }
-    .swiper-wrapper
-    {
-        width: 100%; 
+    .swiper-wrapper {
+        width: 100%;
         max-width: 280px;
-        margin: 0 auto; 
+        margin: 0 auto;
     }
-    .swipper-doctors
-    {
+    .swipper-doctors {
         width: 100%;
     }
-    .block-services
-    {
+    .block-services {
         align-content: stretch;
         width: 280px;
         padding: 10px;
     }
-    .our-team_dental-title 
-    {
+    .our-team_dental-title {
         font-size: 16px;
         width: 265px;
     }
-    .services_block 
-    {
+    .services_block {
         width: 285px;
     }
-    .services-treatment_img 
-    {
+    .services-treatment_img {
         padding: 50px 100px;
     }
-    .services-prosthetic_img 
-    {
+    .services-prosthetic_img {
         padding: 50px 110px;
     }
-    .services-surgery_img 
-    {
+    .services-surgery_img {
         padding: 45px 100px;
     }
-    .services-prevention_img 
-    {
+    .services-prevention_img {
         padding: 65px 100px;
     }
-    .services_title 
-    {
+    .services_title {
         font-size: 16px;
     }
-    .box-open-hours_item
-    {
+    .box-open-hours_item {
         width: 155px;
     }
-    .box-contact-services_item
-    {
+    .box-contact-services_item {
         width: 185px;
     }
-    .form-contactUs 
-    {
+    .form-contactUs {
         width: 300px;
         height: 785px;
         padding: 30px;

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,6 +11,7 @@
     <link rel="stylesheet" href="./css/style.css">
     <title>Dental Kit</title>
 </head>
+
 <body class="wrapper-header">
     <!-- Header -->
     <header class="header">
@@ -53,6 +55,10 @@
                     </select>
                     <button class="header-btn" data-i18n="nav.bookNow">Book Now</button>
                 </div>
+                <iframe class="header-map" 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3075.263395859616!2d14.444495899999998!3d50.1081429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b95bbd311ee99%3A0x868426adc3dc9ebf!2sDental%20Kit%20s.r.o.!5e1!3m2!1scs!2scz!4v1792959272236!5m2!1scs!2scz" 
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
             </div>
         </div>
     </header>
@@ -63,9 +69,10 @@
             <div class="container">
                 <div class="clinic-block">
                     <div class="clinic-box">
-                        <h1 class="clinic-title" data-i18n="hero.title">A <span>dentistry clinic</span> you can trust
+                        <img class="clinic-zub" src="./images/bg-zub.jpg" alt="">
+                        <h1 class="clinic-title" data-i18n="hero.title">
+                            A <span>dentistry clinic</span> you can trust
                         </h1>
-                        <!-- <button class="clinic-btn" data-i18n="hero.btn1">Book an Appointment</button> -->
                     </div>
                     <div class="swiper mySwiper">
                         <div class="swiper-wrapper">
@@ -116,8 +123,7 @@
                                 </li>
                                 <li class="box-open-hours_item">
                                     <p class="box-open-hours_link">
-                                        <span data-i18n="hoursBox.monFri">Mon - Fri:</span> <span
-                                            data-i18n="hoursBox.time">8:00 AM to 17:00 PM</span>
+                                        <span data-i18n="hoursBox.monFri">Mon - Fri:</span> <span data-i18n="hoursBox.time">8:00 AM to 17:00 PM</span>
                                     </p>
                                 </li>
                             </ul>
@@ -131,20 +137,16 @@
                                     <p class="box-contact-services_text" data-i18n="servicesBox.title">Services</p>
                                 </li>
                                 <li class="box-contact-services_item">
-                                    <a class="box-contact-services_link" href="./TherapeuticDentistry.html"
-                                        data-i18n="servicesBox.item1">Therapeutic Dentistry</a>
+                                    <a class="box-contact-services_link" href="./TherapeuticDentistry.html" data-i18n="servicesBox.item1">Therapeutic Dentistry</a>
                                 </li>
                                 <li class="box-contact-services_item">
-                                    <a class="box-contact-services_link" href="./ProstheticDentistry.html"
-                                        data-i18n="servicesBox.item2">Prosthetic Dentistry</a>
+                                    <a class="box-contact-services_link" href="./ProstheticDentistry.html" data-i18n="servicesBox.item2">Prosthetic Dentistry</a>
                                 </li>
                                 <li class="box-contact-services_item">
-                                    <a class="box-contact-services_link" href="./Surgery.html"
-                                        data-i18n="servicesBox.item3">Surgery</a>
+                                    <a class="box-contact-services_link" href="./Surgery.html" data-i18n="servicesBox.item3">Surgery</a>
                                 </li>
                                 <li class="box-contact-services_item">
-                                    <a class="box-contact-services_link" href="./Prevention.html"
-                                        data-i18n="servicesBox.item4">Prevention</a>
+                                    <a class="box-contact-services_link" href="./Prevention.html" data-i18n="servicesBox.item4">Prevention</a>
                                 </li>
                             </ul>
                         </div>
@@ -168,16 +170,14 @@
                         <img class="services-treatment_img" src="./images/icon_4.svg" alt="Therapeutic Dentistry">
                         <div class="services-treatment">
                             <h3 class="services_title" data-i18n="ourServices.therapeutic">Therapeutic Dentistry</h3>
-                            <a class="services_link" href="./TherapeuticDentistry.html"
-                                data-i18n="ourServices.learnMore">Learn More</a>
+                            <a class="services_link" href="./TherapeuticDentistry.html" data-i18n="ourServices.learnMore">Learn More</a>
                         </div>
                     </div>
                     <div class="services_block">
                         <img class="services-prosthetic_img" src="./images/icon_2.svg" alt="Prosthetic Dentistry">
                         <div class="services-prosthetic">
                             <h3 class="services_title" data-i18n="ourServices.prosthetic">Prosthetic Dentistry</h3>
-                            <a class="services_link" href="./ProstheticDentistry.html"
-                                data-i18n="ourServices.learnMore">Learn More</a>
+                            <a class="services_link" href="./ProstheticDentistry.html" data-i18n="ourServices.learnMore">Learn More</a>
                         </div>
                     </div>
                     <div class="services_block">
@@ -226,8 +226,8 @@
                 <div class="wrapper-contactUs">
                     <div class="contactUs-block">
                         <a class="contactUs-link" href="./contact.html" data-i18n="contactUs.label">Contact Us</a>
-                        <h2 class="contactUs-title" data-i18n="contactUs.title">Get in touch to book your first
-                            appointment</h2>
+                        <h2 class="contactUs-title" data-i18n="contactUs.title">Get in touch to book your first appointment
+                        </h2>
                         <address class="contactUs-sddress">
                             <ul class="contactUs-list">
                                 <li class="contactUs-item">
@@ -251,31 +251,24 @@
                                 <div class="form-box_1">
                                     <li class="form-item">
                                         <label class="form-label" for="cb-name" data-i18n="contactUs.name">Name</label>
-                                        <input class="form-input" id="cb-name" name="name" type="text"
-                                            data-i18n-placeholder="contactUs.namePh" placeholder="Full Name" required>
+                                        <input class="form-input" id="cb-name" name="name" type="text" data-i18n-placeholder="contactUs.namePh" placeholder="Full Name" required>
                                     </li>
                                     <li class="form-item">
                                         <label class="form-label" for="cb-email" data-i18n="contactUs.email">Email
                                             Address</label>
-                                        <input class="form-input" id="cb-email" name="email" type="email"
-                                            data-i18n-placeholder="contactUs.emailPh" placeholder="email@example.com"
-                                            required>
+                                        <input class="form-input" id="cb-email" name="email" type="email" data-i18n-placeholder="contactUs.emailPh" placeholder="email@example.com" required>
                                     </li>
                                 </div>
                                 <div class="form-box_2">
                                     <li class="form-item">
                                         <label class="form-label" for="cb-phone" data-i18n="contactUs.phone">Phone
                                             Number</label>
-                                        <input class="form-input" id="cb-phone" name="phone" type="tel"
-                                            data-i18n-placeholder="contactUs.phonePh" placeholder="+420 792 558 607"
-                                            required>
+                                        <input class="form-input" id="cb-phone" name="phone" type="tel" data-i18n-placeholder="contactUs.phonePh" placeholder="+420 792 558 607" required>
                                     </li>
                                     <li class="form-item">
-                                        <label class="form-label" for="cb-service"
-                                            data-i18n="contactUs.service">Service</label>
+                                        <label class="form-label" for="cb-service" data-i18n="contactUs.service">Service</label>
                                         <div class="form-select-wrapper">
-                                            <select class="form-input form-select" id="cb-service" name="service"
-                                                data-i18n-select="serviceOptions" required>
+                                            <select class="form-input form-select" id="cb-service" name="service" data-i18n-select="serviceOptions" required>
                                                 <option value="" data-i18n="contactUs.servicePh" disabled selected>
                                                     Service</option>
                                                 <option value="consultation" data-i18n="ourServices.consultation">
@@ -288,9 +281,7 @@
                             </ul>
                             <div class="form_box">
                                 <label class="form-label" for="cb-message" data-i18n="contactUs.message">Message</label>
-                                <textarea class="form-textarea" id="cb-message" name="message"
-                                    data-i18n-placeholder="contactUs.messagePh"
-                                    placeholder="Please describe what service you are interested in..."></textarea>
+                                <textarea class="form-textarea" id="cb-message" name="message" data-i18n-placeholder="contactUs.messagePh" placeholder="Please describe what service you are interested in..."></textarea>
                             </div>
                             <button class="form-btn" type="submit" data-i18n="contactUs.submit">Submit</button>
                             <p class="form-status" id="cb-status" role="status" aria-live="polite"></p>
@@ -344,8 +335,7 @@
                                     <a class="menu_link" href="./contact.html" data-i18n="footer.contactPage">Contact</a>
                                 </li>
                                 <li class="menu_item">
-                                    <a class="menu_link" href="./plans.html" data-i18n="nav.prices"
-                                        data-i18n="footer.plans">Plans</a>
+                                    <a class="menu_link" href="./plans.html" data-i18n="nav.prices" data-i18n="footer.plans">Plans</a>
                                 </li>
                             </ul>
                         </div>
@@ -437,8 +427,7 @@
     <div id="cw-panel" role="dialog" aria-label="AI assistant">
         <div id="cw-head">
             <div id="cw-ava">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                     <circle cx="12" cy="7" r="4"></circle>
                 </svg>
@@ -469,4 +458,5 @@
     <script type="module" src="js/chat-widget.js"></script>
     <script type="module" src="js/booking-calendar.js"></script>
 </body>
+
 </html>
