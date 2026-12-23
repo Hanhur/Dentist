@@ -173,7 +173,7 @@ body {
 
 .header-map
 {
-    width: 200px;
+    width: 100px;
     height: 100px;
     border-radius: 10px;
 }
@@ -939,7 +939,7 @@ body {
 
 @media screen and (max-width: 1135px) {
     .header-inner {
-        display: flex;
+        justify-content: center;
         gap: 20px;
     }
     .clinic-title {
@@ -1432,6 +1432,9 @@ body {
     .contact-link,
     .contact-item p {
         font-size: 14px;
+    }
+    .clinic-zub {
+        width: 300px;
     }
 }
 
